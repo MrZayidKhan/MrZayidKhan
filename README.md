@@ -1,89 +1,49 @@
- <div align="center">
-
-# 👋 Hey, I'm <ins>Zayid!</ins>
-
-<img src="https://media1.tenor.com/m/IieZUsqoYCwAAAAC/developer.gif" width="200" alt="Developer GIF" />
-
-### <code>&lt; Systems, Web &amp; Cloud Infrastructure Builder /&gt;</code>
-
-Building practical software, automating workflows, and understanding systems under the hood.
-
-[![Profile Views](https://komarev.com/ghpvc/?username=MrZayidKhan&color=c77dff&style=flat-square&label=PROFILE+VIEWS)](https://github.com/MrZayidKhan)
-
-</div>
-
----
-
-<div align="center">
-
-### 💻 Languages & Core
-
-<img src="https://skillicons.dev/icons?i=c,java,python,html,css" alt="Languages" />
-
-### ⚡ JavaScript Ecosystem & Backend
-
-<img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,fastapi" alt="JavaScript and Backend" />
-
-### 🗄️ Databases & DevOps
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,docker,kubernetes,githubactions" alt="Databases and DevOps" />
-
-### 🛠️ Environment & Tools
-
-<p>
-  <a href="https://code.visualstudio.com/">
-    <img src="https://skillicons.dev/icons?i=vscode" height="38" alt="VS Code" />
-  </a>&nbsp;&nbsp;
-  <a href="https://github.com/MrZayidKhan">
-    <img src="https://skillicons.dev/icons?i=github" height="38" alt="GitHub" />
-  </a>&nbsp;&nbsp;
-  <a href="https://www.gimp.org/">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gimp/gimp-original.svg" height="38" alt="GIMP" />
-  </a>&nbsp;&nbsp;
-  <a href="https://www.canva.com/">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" height="38" alt="Canva" />
-  </a>&nbsp;&nbsp;
-  <a href="https://clipchamp.com/">
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Microsoft_Clipchamp_Logo_and_Wordmark_(2025_-_present).svg" height="32" alt="Microsoft Clipchamp" />
-  </a>
+<p align="center">
+  <img src="./assets/synthetic-garden.svg" width="960" alt="Zayid Khan — synthetic garden with violet mechanical flowers and circuit-board stems" />
 </p>
 
-</div>
+# Hey, I’m Zayid
 
----
+I build practical software, automate workflows, and like understanding how systems work under the hood. **Python is my go-to language.** I reach for other languages when the project calls for them.
 
-## 🚀 Projects
+[LinkedIn](https://www.linkedin.com/in/mohammed-zayid-khan-449a952b6) · [Email](mailto:Khanzayid2005@gmail.com) · [GitHub](https://github.com/MrZayidKhan)
 
-- **[IbisPanel]**  
-  A Pterodactyl-inspired game server management panel.
+![Python first](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&pause=2200&color=B985F4&width=400&height=32&lines=Python+first%3BSystems+under+the+hood%3BSoftware+that+solves+real+problems)
 
-- **AI Agent Security Middleware**  
-  Security middleware for detecting prompt injection and preventing unauthorized AI agent actions.
+## In the garden
 
-- **EduWeave**  
-  An educational platform developed using React, FastAPI and PostgreSQL.
+| Project | What it does |
+| :-- | :-- |
+| **[AI Agent Security Middleware ↗](https://github.com/MrZayidKhan/ai-security-middleware)** | Defensive middleware for detecting prompt injection and blocking unauthorized AI agent actions. |
+| **[AetherGrid ↗](https://github.com/MrZayidKhan/AetherGrid)** | A blockchain project built with Solidity, Hardhat, and Polygon. |
+| **EduWeave** | An education platform built with React, FastAPI, and PostgreSQL. |
 
-- **AetherGrid**  
-  A blockchain project built with Solidity, Hardhat and Polygon.
+## Under the canopy
 
----
+<details>
+<summary><strong>Languages, infrastructure, and tools</strong></summary>
 
-<div align="center">
+- **Go-to:** Python and FastAPI
+- **Web and backend:** JavaScript, TypeScript, React, Node.js, HTML, and CSS
+- **Other languages:** C, Java, and Solidity
+- **Databases:** PostgreSQL, MySQL, and Supabase
+- **Infrastructure and automation:** Docker, Kubernetes, and GitHub Actions
+- **Workspace and creative tools:** VS Code, GitHub, GIMP, Canva, and Clipchamp
 
-### 📊 GitHub Analytics
+</details>
 
-<img src="https://github-readme-stats.vercel.app/api?username=MrZayidKhan&hide_border=true&show_icons=true&include_all_commits=true&count_private=false&bg_color=0d0714&title_color=c77dff&icon_color=ff4d6d&text_color=e0aaff" height="165" alt="GitHub Stats" />
+<details>
+<summary><strong>GitHub activity and stats</strong></summary>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MrZayidKhan&hide_border=true&background=0d0714&ring=c77dff&fire=ff4d6d&currStreakLabel=c77dff&sideLabels=e0aaff&currStreakNum=ffffff&sideNums=ffffff&dates=9d4edd" height="165" alt="GitHub Streak" />
+[![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=MrZayidKhan&bg_color=171022&color=d8b9fc&line=b985f4&point=f2dfff&hide_border=true&hide_title=true)](https://github.com/MrZayidKhan#js-contribution-activity)
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrZayidKhan&hide_border=true&include_all_commits=true&count_private=true&layout=compact&bg_color=0d0714&title_color=c77dff&text_color=e0aaff" alt="Top Languages" />
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=MrZayidKhan&hide_border=true&show_icons=true&bg_color=171022&title_color=d8b9fc&icon_color=b985f4&text_color=e9dcf8)
+![GitHub streak](https://streak-stats.demolab.com/?user=MrZayidKhan&theme=dark&hide_border=true&background=171022&ring=b985f4&fire=d8b9fc&currStreakLabel=d8b9fc)
 
-</div>
+[View activity on GitHub](https://github.com/MrZayidKhan#js-contribution-activity)
 
----
+</details>
 
-<div align="center">
-
-*Always building. Always learning.*
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=MrZayidKhan&amp;color=8b5bbf&amp;style=flat-square&amp;label=Profile+views" alt="Profile view counter" />
+</p>
