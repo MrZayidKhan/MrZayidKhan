@@ -37,9 +37,8 @@
 
 <p align="center">
   <a href="https://github.com/MrZayidKhan#js-contribution-activity">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=MrZayidKhan&amp;bg_color=171022&amp;color=ead6ff&amp;line=b985f4&amp;point=f4c7ff&amp;area=true&amp;hide_border=true&amp;radius=16" width="100%" alt="GitHub contribution activity graph" />
-  </a>
-  <a href="https://github.com/MrZayidKhan#js-contribution-activity">
     <img src="https://streak-stats.demolab.com/?user=MrZayidKhan&amp;theme=dark&amp;hide_border=true&amp;background=171022&amp;ring=b985f4&amp;fire=d8b9fc&amp;currStreakLabel=d8b9fc" width="60%" alt="GitHub contribution streak" />
   </a>
 </p>
+
+<p align="center"><a href="https://github.com/MrZayidKhan#js-contribution-activity">View contribution history</a></p>
