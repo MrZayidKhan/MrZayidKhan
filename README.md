@@ -18,11 +18,11 @@
 ## Featured projects
 
 <p align="center">
-  <a href="https://github.com/MrZayidKhan/M355 43 382 32 409 43V62Q409 86 382 102 355 86 355 62Z M370 68l8 8 16-18"><img src="./assets/violet-security.svg" width="48%" alt="AI Security Middleware · Prompt inspection for AI agents · Python · agent integration" /></a>
-  <a href="https://github.com/MrZayidKhan/M383 35l29 17v34l-29 17-29-17V52Z M354 52l29 17 29-17m-29 17v34"><img src="./assets/violet-aether.svg" width="48%" alt="AetherGrid · Renewable energy credit marketplace · Solidity · Hardhat · React" /></a>
+  <a href="https://github.com/MrZayidKhan/ai-security-middleware"><img src="./assets/violet-security.svg" width="48%" alt="AI Security Middleware · Prompt inspection for AI agents · Python · agent integration" /></a>
+  <a href="https://github.com/MrZayidKhan/AetherGrid"><img src="./assets/violet-aether.svg" width="48%" alt="AetherGrid · Renewable energy credit marketplace · Solidity · Hardhat · React" /></a>
   <br />
-  <a href="https://github.com/MrZayidKhan/M350 62l33-18 33 18-33 18Z M360 68v19q23 15 46 0V68m10-6v25"><img src="./assets/violet-edu.svg" width="48%" alt="EduWeave · Academic workflows in one workspace · FastAPI · React · PostgreSQL" /></a>
-  <a href="https://github.com/MrZayidKhan/M349 69h9l8-18 11 37 11-53 11 39 8-16 7 11h8"><img src="./assets/violet-emoti.svg" width="48%" alt="EmotiTune · Mood-based Spotify and ESP32 controls · Python · OpenCV · Spotify API" /></a>
+  <a href="https://github.com/MrZayidKhan/EduWeave"><img src="./assets/violet-edu.svg" width="48%" alt="EduWeave · Academic workflows in one workspace · FastAPI · React · PostgreSQL" /></a>
+  <a href="https://github.com/MrZayidKhan/EmotiTune"><img src="./assets/violet-emoti.svg" width="48%" alt="EmotiTune · Mood-based Spotify and ESP32 controls · Python · OpenCV · Spotify API" /></a>
 </p>
 
 ## Technologies and tools
