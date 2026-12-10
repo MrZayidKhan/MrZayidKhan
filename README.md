@@ -21,8 +21,8 @@
   <a href="https://github.com/MrZayidKhan/ai-security-middleware"><img src="./assets/violet-security.svg" width="48%" alt="AI Security Middleware · Prompt inspection for AI agents · Python · agent integration" /></a>
   <a href="https://github.com/MrZayidKhan/AetherGrid"><img src="./assets/violet-aether.svg" width="48%" alt="AetherGrid · Renewable energy credit marketplace · Solidity · Hardhat · React" /></a>
   <br />
-  <a href="https://github.com/MrZayidKhan/EduWeave"><img src="./assets/violet-edu.svg" width="48%" alt="EduWeave · Academic workflows in one workspace · FastAPI · React · PostgreSQL" /></a>
-  <a href="https://github.com/MrZayidKhan/EmotiTune"><img src="./assets/violet-emoti.svg" width="48%" alt="EmotiTune · Mood-based Spotify and ESP32 controls · Python · OpenCV · Spotify API" /></a>
+  <a href="https://github.com/MrZayidKhan/Grid-Based-Agent-Simulation"><img src="./assets/violet-grid.svg" width="48%" alt="Grid-Based Agent Simulation · An agent that explores and adapts · Python · Pygame" /></a>
+  <a href="https://github.com/MrZayidKhan/flora-archive"><img src="./assets/violet-flora.svg" width="48%" alt="Flora Archive · Searchable flower catalog and analytics · Java · JSP · MySQL" /></a>
 </p>
 
 ## Technologies and tools
