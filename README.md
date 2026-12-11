@@ -31,18 +31,20 @@
 
 | Area | Technologies |
 | --- | --- |
-| Languages | Python, JavaScript, TypeScript, Java, C, Solidity |
-| Frontend | React, Next.js, HTML, CSS |
-| Backend and APIs | FastAPI, Flask, Node.js |
-| Databases and platforms | PostgreSQL, MySQL, Supabase |
-| Project-specific tools | Pygame for simulations, Hardhat for Ethereum development |
+| Languages | <img src="https://skillicons.dev/icons?i=python&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;Python &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;JavaScript &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;TypeScript &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=java&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;Java &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=c&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;C &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=solidity&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;Solidity |
+| Frontend | <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;React &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;Next.js &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=html&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;HTML &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=css&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;CSS |
+| Backend and APIs | <img src="https://skillicons.dev/icons?i=fastapi&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;FastAPI &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=flask&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;Flask &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;Node.js |
+| Databases and platforms | <img src="https://skillicons.dev/icons?i=postgres&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;PostgreSQL &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;MySQL &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=supabase&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;Supabase |
+| Project-specific tools | 🎮&nbsp;Pygame &nbsp; · &nbsp; 👷&nbsp;Hardhat |
 
 ## Development tools
 
-- **Editor** · Visual Studio Code
-- **Version control** · Git and GitHub
-- **CI/CD** · GitHub Actions
-- **Containers and orchestration** · Docker and Kubernetes
+| Workflow | Tools |
+| --- | --- |
+| Editor | <img src="https://skillicons.dev/icons?i=vscode&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;Visual&nbsp;Studio&nbsp;Code |
+| Version control | <img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;Git &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;GitHub |
+| CI/CD | <img src="https://skillicons.dev/icons?i=githubactions&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;GitHub&nbsp;Actions |
+| Containers and orchestration | <img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;Docker &nbsp; · &nbsp; <img src="https://skillicons.dev/icons?i=kubernetes&amp;theme=dark" width="22" height="22" align="absmiddle" alt="" />&nbsp;Kubernetes |
 
 ## GitHub activity
 
