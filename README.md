@@ -25,13 +25,24 @@
   <a href="https://github.com/MrZayidKhan/flora-archive"><img src="./assets/violet-flora.svg" width="48%" alt="Flora Archive · Searchable flower catalog and analytics · Java · JSP · MySQL" /></a>
 </p>
 
-## Technologies and tools
+## Tech stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,c,solidity,html,css&amp;theme=dark&amp;perline=8" alt="Languages and web: Python, JavaScript, TypeScript, Java, C, Solidity, HTML, and CSS" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=fastapi,react,nodejs,postgres,mysql,supabase,docker,kubernetes,githubactions,vscode&amp;theme=dark&amp;perline=10" alt="Frameworks and tools: FastAPI, React, Node.js, PostgreSQL, MySQL, Supabase, Docker, Kubernetes, GitHub Actions, and VS Code" />
-</p>
+**Python-first development for APIs, automation, and applied AI.**
+
+| Area | Technologies |
+| --- | --- |
+| Languages | Python, JavaScript, TypeScript, Java, C, Solidity |
+| Frontend | React, Next.js, HTML, CSS |
+| Backend and APIs | FastAPI, Flask, Node.js |
+| Databases and platforms | PostgreSQL, MySQL, Supabase |
+| Project-specific tools | Pygame for simulations, Hardhat for Ethereum development |
+
+## Development tools
+
+- **Editor** · Visual Studio Code
+- **Version control** · Git and GitHub
+- **CI/CD** · GitHub Actions
+- **Containers and orchestration** · Docker and Kubernetes
 
 ## GitHub activity
 
