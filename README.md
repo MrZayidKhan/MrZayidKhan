@@ -8,7 +8,7 @@
   <a href="https://github.com/MrZayidKhan?tab=repositories"><img src="https://img.shields.io/badge/Repositories-2b1843?style=for-the-badge&logo=github&logoColor=e4c2ff" alt="Repositories" /></a>
 </p>
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=19&amp;duration=2700&amp;pause=850&amp;color=C99AF7&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+software+with+purpose;Exploring+AI+and+agent+behavior;Connecting+systems+through+code;Learning.+Building.+Refining." alt="Building software with purpose; exploring AI and agent behavior; connecting systems through code." /></p>
+<p align="center"><strong>Software · Intelligence · Security</strong></p>
 <p align="center"><sub>B.E. CSE (AIML) · Vidyavardhaka College of Engineering · Mysuru, India</sub></p>
 
 <h2 align="center"><img src="./assets/section-01.svg" width="100%" alt="Selected work" /></h2>
@@ -31,7 +31,7 @@ Four projects exploring different layers of computing — from agent behavior to
 
 <h2 align="center"><img src="./assets/section-02.svg" width="100%" alt="About me" /></h2>
 
-<p align="center"><img src="./assets/violet-focus.svg" width="100%" alt="Education: B.E. CSE (AIML), VVCE. Python-first development. Interests: applied AI, security, IoT and smart contracts." /></p>
+<p align="center"><img src="./assets/violet-identity.svg" width="100%" alt="Education: B.E. CSE (AIML), VVCE. Python-first development. Interests: applied AI, security, IoT and smart contracts." /></p>
 
 I'm an engineering student exploring how intelligent systems work, how software connects them, and how to make those systems more dependable.
 
@@ -90,18 +90,19 @@ Python, pygame-ce, ONNX Runtime, Rust dashboard integration, Hardhat, Solidity, 
 <h2 align="center"><img src="./assets/section-04.svg" width="100%" alt="Development activity" /></h2>
 
 <p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MrZayidKhan&amp;theme=tokyonight" width="100%" alt="GitHub contribution overview" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MrZayidKhan&amp;theme=tokyonight" width="48%" alt="GitHub statistics" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MrZayidKhan&amp;theme=tokyonight&amp;utcOffset=5.5" width="48%" alt="Commit activity by hour, IST" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MrZayidKhan&amp;theme=midnight_purple" width="100%" alt="GitHub contribution overview" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MrZayidKhan&amp;theme=midnight_purple" width="48%" alt="GitHub statistics" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MrZayidKhan&amp;theme=midnight_purple&amp;utcOffset=5.5" width="48%" alt="Commit activity by hour, IST" />
 </p>
 
 <p align="center"><img src="https://streak-stats.demolab.com/?user=MrZayidKhan&amp;theme=dark&amp;hide_border=true&amp;background=171022&amp;ring=b985f4&amp;fire=d8b9fc&amp;currStreakLabel=d8b9fc&amp;sideLabels=d8b9fc&amp;currStreakNum=f8edff&amp;sideNums=f8edff" width="78%" alt="GitHub contribution streak" /></p>
 
-<p align="center"><img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MrZayidKhan&amp;bg_color=171022&amp;color=d8b9fc&amp;line=b985f4&amp;point=f3d7ff&amp;area=true&amp;hide_border=true&amp;custom_title=Violet%20Activity%20Pulse" width="100%" alt="Recent GitHub contribution activity graph" /></p>
+<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=MrZayidKhan&amp;bg_color=171022&amp;color=d8b9fc&amp;line=b985f4&amp;point=f3d7ff&amp;area=true&amp;hide_border=true&amp;custom_title=Violet%20Activity%20Pulse" width="100%" alt="Recent GitHub contribution activity graph" /></p>
 
-### Achievement constellation
+### Violet relics
 
-<p align="center"><img src="https://trophy.ryglcloud.net/?username=MrZayidKhan&amp;theme=discord&amp;column=6&amp;row=1&amp;margin-w=8&amp;no-frame=true&amp;no-bg=true" width="100%" alt="GitHub trophy achievements" /></p>
+<p align="center"><img src="./assets/violet-relics.svg" width="100%" alt="Four animated gems representing AI security, blockchain, agent systems and full-stack development" /></p>
+<p align="center"><sub>Four project-backed disciplines, not ranked awards.</sub></p>
 
 <h2 align="center"><img src="./assets/section-05.svg" width="100%" alt="Contribution serpent" /></h2>
 
@@ -115,7 +116,7 @@ Python, pygame-ce, ONNX Runtime, Rust dashboard integration, Hardhat, Solidity, 
 
 ### Project star history
 
-<p align="center"><a href="https://www.star-history.com/#MrZayidKhan/ai-security-middleware&amp;MrZayidKhan/AetherGrid&amp;MrZayidKhan/Grid-Based-Agent-Simulation&amp;Date"><img src="https://api.star-history.com/svg?repos=MrZayidKhan/ai-security-middleware,MrZayidKhan/AetherGrid,MrZayidKhan/Grid-Based-Agent-Simulation&amp;type=Date&amp;theme=dark" width="100%" alt="Star history of selected repositories" /></a></p>
+<p align="center"><a href="https://www.star-history.com/#MrZayidKhan/ai-security-middleware&amp;MrZayidKhan/AetherGrid&amp;MrZayidKhan/Grid-Based-Agent-Simulation&amp;Date"><img src="https://api.star-history.com/image?repos=MrZayidKhan/ai-security-middleware,MrZayidKhan/AetherGrid,MrZayidKhan/Grid-Based-Agent-Simulation&amp;type=Date&amp;theme=dark" width="100%" alt="Star history of selected repositories" /></a></p>
 
 <h2 align="center"><img src="./assets/section-06.svg" width="100%" alt="Connect" /></h2>
 
