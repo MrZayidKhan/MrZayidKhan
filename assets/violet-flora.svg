@@ -6,11 +6,11 @@
   <radialGradient id="light"><stop stop-color="#a05cff" stop-opacity=".36"/><stop offset="1" stop-color="#a05cff" stop-opacity="0"/></radialGradient>
   <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#e3baff" opacity=".14"/></pattern>
 </defs>
-<rect x="1" y="1" width="458" height="150" rx="23" fill="url(#bg)" stroke="#8253b4"/>
+<path d="M16 1H424L459 36V135L443 151H36L1 116V16Z" fill="url(#bg)" stroke="#8253b4"/><style>.pulse{animation:pulse 3s ease-in-out infinite}.run{stroke-dasharray:9 90;animation:run 3s linear infinite}.dot{animation:dot 3s ease-in-out infinite}@keyframes pulse{50%{opacity:.35}}@keyframes run{to{stroke-dashoffset:-198}}@keyframes dot{50%{opacity:.2}}@media(prefers-reduced-motion:reduce){.pulse,.run,.dot{animation:none}}</style>
 <path d="M328 2h108q23 0 23 23v103q0 23-23 23H324l35-75Z" fill="url(#dots)"/>
-<circle cx="382" cy="68" r="46" fill="url(#light)"/>
+<circle class="pulse" cx="382" cy="68" r="46" fill="url(#light)"/>
 <path d="M382 101V65 M382 81q-22 2-24-16 17-1 24 16m0 9q22 2 24-16-17-1-24 16 M382 66q-25-6-14-22 8-8 14 6 6-14 14-6 11 16-14 22Z" stroke="#c9afff" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="23" y="50" font-family="Inter,Segoe UI,sans-serif" font-size="24" font-weight="750" fill="#f8edff">Flora Archive</text>
+<path d="M382 101V65" fill="none" stroke="#f1c5ff" stroke-width="2" class="run"/><path d="M382 66q-25-6-14-22 8-8 14 6 6-14 14-6 11 16-14 22Z" fill="none" stroke="#ffffff" stroke-width="2" class="pulse"/><circle cx="430" cy="22" r="3" fill="#e7b7ff" class="dot"/><text x="23" y="50" font-family="Inter,Segoe UI,sans-serif" font-size="24" font-weight="750" fill="#f8edff">Flora Archive</text>
 <text x="24" y="80" font-family="Inter,Segoe UI,sans-serif" font-size="14" font-weight="500" fill="#e4d4f4">Flower catalog and research analytics</text>
 <path d="M24 102h287" stroke="#714c96"/>
 <text x="24" y="125" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="650" fill="#c9afff">Java · JSP · MySQL</text>
