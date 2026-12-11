@@ -8,10 +8,10 @@
   <a href="https://github.com/MrZayidKhan?tab=repositories"><img src="https://img.shields.io/badge/Repositories-2b1843?style=for-the-badge&logo=github&logoColor=e4c2ff" alt="Repositories" /></a>
 </p>
 
-<p align="center"><strong>Building at the intersection of software, intelligence and security.</strong></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=19&amp;duration=2700&amp;pause=850&amp;color=C99AF7&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+software+with+purpose;Exploring+AI+and+agent+behavior;Connecting+systems+through+code;Learning.+Building.+Refining." alt="Building software with purpose; exploring AI and agent behavior; connecting systems through code." /></p>
 <p align="center"><sub>B.E. CSE (AIML) · Vidyavardhaka College of Engineering · Mysuru, India</sub></p>
 
-## ◇ Selected work
+<h2 align="center"><img src="./assets/section-01.svg" width="100%" alt="Selected work" /></h2>
 
 Four projects exploring different layers of computing — from agent behavior to decentralized systems.
 
@@ -29,13 +29,13 @@ Four projects exploring different layers of computing — from agent behavior to
 
 <p align="right"><a href="https://github.com/MrZayidKhan?tab=repositories">Explore all repositories ↗</a></p>
 
-## ◇ About me
+<h2 align="center"><img src="./assets/section-02.svg" width="100%" alt="About me" /></h2>
 
 <p align="center"><img src="./assets/violet-focus.svg" width="100%" alt="Education: B.E. CSE (AIML), VVCE. Python-first development. Interests: applied AI, security, IoT and smart contracts." /></p>
 
 I'm an engineering student exploring how intelligent systems work, how software connects them, and how to make those systems more dependable.
 
-## ◇ Technical toolkit
+<h2 align="center"><img src="./assets/section-03.svg" width="100%" alt="Technical toolkit" /></h2>
 
 <p><strong>◇ Languages</strong></p>
 <p>
@@ -85,13 +85,42 @@ Python, pygame-ce, ONNX Runtime, Rust dashboard integration, Hardhat, Solidity, 
 
 </details>
 
-## ◇ Development activity
+<p align="center"><img src="https://raw.githubusercontent.com/MrZayidKhan/MrZayidKhan/violet-output/languages.svg" width="100%" alt="Public repository language distribution" /></p>
+
+<h2 align="center"><img src="./assets/section-04.svg" width="100%" alt="Development activity" /></h2>
 
 <p align="center">
-  <a href="https://github.com/MrZayidKhan#js-contribution-activity"><img src="https://streak-stats.demolab.com/?user=MrZayidKhan&amp;theme=dark&amp;hide_border=true&amp;background=171022&amp;ring=b985f4&amp;fire=d8b9fc&amp;currStreakLabel=d8b9fc" width="65%" alt="GitHub contribution streak" /></a>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MrZayidKhan&amp;theme=tokyonight" width="100%" alt="GitHub contribution overview" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MrZayidKhan&amp;theme=tokyonight" width="48%" alt="GitHub statistics" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MrZayidKhan&amp;theme=tokyonight&amp;utcOffset=5.5" width="48%" alt="Commit activity by hour, IST" />
 </p>
-<p align="center"><a href="https://github.com/MrZayidKhan#js-contribution-activity">Contribution history</a></p>
 
----
+<p align="center"><img src="https://streak-stats.demolab.com/?user=MrZayidKhan&amp;theme=dark&amp;hide_border=true&amp;background=171022&amp;ring=b985f4&amp;fire=d8b9fc&amp;currStreakLabel=d8b9fc&amp;sideLabels=d8b9fc&amp;currStreakNum=f8edff&amp;sideNums=f8edff" width="78%" alt="GitHub contribution streak" /></p>
 
-<p align="center"><sub>◇ &nbsp; Explore. Build. Refine. &nbsp; ◇</sub></p>
+<p align="center"><img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MrZayidKhan&amp;bg_color=171022&amp;color=d8b9fc&amp;line=b985f4&amp;point=f3d7ff&amp;area=true&amp;hide_border=true&amp;custom_title=Violet%20Activity%20Pulse" width="100%" alt="Recent GitHub contribution activity graph" /></p>
+
+### Achievement constellation
+
+<p align="center"><img src="https://trophy.ryglcloud.net/?username=MrZayidKhan&amp;theme=discord&amp;column=6&amp;row=1&amp;margin-w=8&amp;no-frame=true&amp;no-bg=true" width="100%" alt="GitHub trophy achievements" /></p>
+
+<h2 align="center"><img src="./assets/section-05.svg" width="100%" alt="Contribution serpent" /></h2>
+
+<p align="center"><a href="https://github.com/MrZayidKhan/MrZayidKhan/actions/workflows/violet-visuals.yml"><img src="https://raw.githubusercontent.com/MrZayidKhan/MrZayidKhan/violet-output/serpent.gif" width="100%" alt="Animated violet serpent traveling across the contribution grid" /></a></p>
+
+### Crystal terrain
+
+<p align="center"><img src="https://raw.githubusercontent.com/MrZayidKhan/MrZayidKhan/violet-output/crystal-calendar.svg" width="100%" alt="Three-dimensional GitHub contribution calendar in violet" /></p>
+
+<sub>Contribution visuals and language spectrum refresh daily through GitHub Actions. <a href="https://github.com/MrZayidKhan/MrZayidKhan/actions/workflows/violet-visuals.yml">Generation status</a>.</sub>
+
+### Project star history
+
+<p align="center"><a href="https://www.star-history.com/#MrZayidKhan/ai-security-middleware&amp;MrZayidKhan/AetherGrid&amp;MrZayidKhan/Grid-Based-Agent-Simulation&amp;Date"><img src="https://api.star-history.com/svg?repos=MrZayidKhan/ai-security-middleware,MrZayidKhan/AetherGrid,MrZayidKhan/Grid-Based-Agent-Simulation&amp;type=Date&amp;theme=dark" width="100%" alt="Star history of selected repositories" /></a></p>
+
+<h2 align="center"><img src="./assets/section-06.svg" width="100%" alt="Connect" /></h2>
+
+<p align="center"><a href="https://www.linkedin.com/in/mohammed-zayid-khan-449a952b6">LinkedIn</a> · <a href="mailto:Khanzayid2005@gmail.com">Email</a> · <a href="https://github.com/MrZayidKhan?tab=repositories">All projects</a></p>
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:171022,50:8253b4,100:e4c2ff&amp;height=110&amp;section=footer" width="100%" alt="" /></p>
+
+<p align="center"><sub>◇ Explore. Build. Refine. ◇</sub></p>
