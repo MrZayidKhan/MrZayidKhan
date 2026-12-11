@@ -89,9 +89,9 @@
 
 <p align="center"><img src="./assets/violet-relics.svg" width="100%" alt="Four animated gems representing AI security, blockchain, agent systems and full-stack development" /></p>
 
-<h2 align="center"><img src="./assets/section-05.svg" width="100%" alt="Contribution serpent" /></h2>
+<h2 align="center"><img src="./assets/section-05.svg" width="100%" alt="Gerbera garden" /></h2>
 
-<p align="center"><a href="https://github.com/MrZayidKhan/MrZayidKhan/actions/workflows/violet-visuals.yml"><img src="https://raw.githubusercontent.com/MrZayidKhan/MrZayidKhan/violet-output/serpent.gif" width="100%" alt="Animated violet serpent traveling across the contribution grid" /></a></p>
+<p align="center"><a href="https://github.com/MrZayidKhan/MrZayidKhan/actions/workflows/violet-visuals.yml"><img src="https://raw.githubusercontent.com/MrZayidKhan/MrZayidKhan/violet-output/gerbera-garden.svg" width="100%" alt="Animated gerbera flowers on commit days, brighter with more commits" /></a></p>
 
 <p align="center"><img src="./assets/violet-terrain-title.svg" width="100%" alt="Crystal terrain: 3D contribution landscape" /></p>
 
