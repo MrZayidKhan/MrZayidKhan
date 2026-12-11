@@ -8,6 +8,7 @@ on:
     paths:
       - .github/workflows/violet-visuals.yml
       - README.md
+      - .github/scripts/generate-gerbera-garden.py
 permissions:
   contents: write
 concurrency:
@@ -40,13 +41,10 @@ jobs:
               return h
           p.write_text(re.sub(r'#[0-9a-fA-F]{6}\b',recolor,s))
           PY
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: MrZayidKhan
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          outputs: |
-            dist/serpent.svg?palette=github-dark&color_snake=%23e9b8ff&color_dots=%231a102a,%23472a70,%237a49b4,%23ae75ef,%23e4c2ff
-            dist/serpent.gif?color_snake=%23e9b8ff&color_background=%23171022&color_dots=%231a102a,%23472a70,%237a49b4,%23ae75ef,%23e4c2ff
+      - name: Generate gerbera commit garden
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python .github/scripts/generate-gerbera-garden.py
       - name: Generate language spectrum
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
