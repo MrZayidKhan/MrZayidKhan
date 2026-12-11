@@ -1,7 +1,7 @@
 name: Violet profile visuals
 on:
   schedule:
-    - cron: '17 0 * * *'
+    - cron: '17 */6 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -82,6 +82,17 @@ jobs:
           parts.append('<text x="28" y="204" font-size="11" font-family="sans-serif" fill="#b8a0d1">Public owned repositories · language bytes, not proficiency · excludes forks, archives and profile repo</text></svg>')
           Path('dist').mkdir(exist_ok=True)
           Path('dist/languages.svg').write_text(''.join(parts))
+          PY
+      - name: Validate generated visuals
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          for name in ('gerbera-garden.svg', 'languages.svg', 'crystal-calendar.svg'):
+              p = Path('dist') / name
+              assert p.stat().st_size > 100, name
+              assert ET.parse(p).getroot().tag.endswith('svg'), name
+              print('Validated', name)
           PY
       - name: Publish generated visuals
         uses: crazy-max/ghaction-github-pages@v5
