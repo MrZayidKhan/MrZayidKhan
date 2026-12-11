@@ -15,32 +15,17 @@
 
 Four projects exploring different layers of computing — from agent behavior to decentralized systems.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/MrZayidKhan/ai-security-middleware"><img src="./assets/violet-security.svg" width="100%" alt="Prompt Security Middleware" /></a>
-<p>Experimental offline prompt inspection using rules and a pretrained neural detector, with a Rust review dashboard.</p>
-<sub>AI SECURITY · WINDOWS PROTOTYPE</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/MrZayidKhan/AetherGrid"><img src="./assets/violet-aether.svg" width="100%" alt="AetherGrid" /></a>
-<p>Hackathon prototype for issuing and trading renewable energy credits using smart contracts.</p>
-<sub>BLOCKCHAIN · SMART CONTRACTS</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/MrZayidKhan/Grid-Based-Agent-Simulation"><img src="./assets/violet-grid.svg" width="100%" alt="Grid-Based Agent Simulation" /></a>
-<p>A heuristic agent that explores unfamiliar maps and reuses experience across attempts. Includes a map editor.</p>
-<sub>AGENT BEHAVIOR · SIMULATION</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/MrZayidKhan/flora-archive"><img src="./assets/violet-flora.svg" width="100%" alt="Flora Archive" /></a>
-<p>A relational flower catalog with search, classification analytics and an authenticated researcher workspace.</p>
-<sub>FULL-STACK · RELATIONAL DATABASES</sub>
-</td>
-</tr>
-</table>
+<p align="left"><a href="https://github.com/MrZayidKhan/ai-security-middleware"><img src="./assets/violet-security.svg" width="64%" alt="Prompt Security Middleware" /></a></p>
+<p align="left"><sub>Experimental offline prompt screening with rules, a pretrained neural detector and a Rust review dashboard. &nbsp; <a href="https://github.com/MrZayidKhan/ai-security-middleware">Explore ↗</a></sub></p>
+
+<p align="right"><a href="https://github.com/MrZayidKhan/AetherGrid"><img src="./assets/violet-aether.svg" width="64%" alt="AetherGrid" /></a></p>
+<p align="right"><sub>Hackathon prototype for issuing and trading renewable energy credits through smart contracts. &nbsp; <a href="https://github.com/MrZayidKhan/AetherGrid">Explore ↗</a></sub></p>
+
+<p align="left"><a href="https://github.com/MrZayidKhan/Grid-Based-Agent-Simulation"><img src="./assets/violet-grid.svg" width="64%" alt="Grid-Based Agent Simulation" /></a></p>
+<p align="left"><sub>Heuristic exploration, persistent experience and a built-in map editor. &nbsp; <a href="https://github.com/MrZayidKhan/Grid-Based-Agent-Simulation">Explore ↗</a></sub></p>
+
+<p align="right"><a href="https://github.com/MrZayidKhan/flora-archive"><img src="./assets/violet-flora.svg" width="64%" alt="Flora Archive" /></a></p>
+<p align="right"><sub>Relational flower catalog, classification analytics and an authenticated researcher workspace. &nbsp; <a href="https://github.com/MrZayidKhan/flora-archive">Explore ↗</a></sub></p>
 
 <p align="right"><a href="https://github.com/MrZayidKhan?tab=repositories">Explore all repositories ↗</a></p>
 
@@ -52,13 +37,46 @@ I'm an engineering student exploring how intelligent systems work, how software 
 
 ## ◇ Technical toolkit
 
-| Domain | Stack |
-| :--- | :--- |
-| Languages | <img src="https://skillicons.dev/icons?i=python,js,ts,java,c,solidity&amp;theme=dark" height="34" alt="Python, JavaScript, TypeScript, Java, C, Solidity" /> |
-| Web | <img src="https://skillicons.dev/icons?i=react,nextjs,html,css&amp;theme=dark" height="34" alt="React, Next.js, HTML, CSS" /> |
-| Backend | <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express&amp;theme=dark" height="34" alt="FastAPI, Flask, Node.js, Express" /> |
-| Data | <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,sqlite&amp;theme=dark" height="34" alt="PostgreSQL, MySQL, Supabase, SQLite" /> |
-| Workflow | <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,kubernetes,vscode&amp;theme=dark" height="34" alt="Git, GitHub, GitHub Actions, Docker, Kubernetes, VS Code" /> |
+<p><strong>◇ Languages</strong></p>
+<p>
+<img src="https://skillicons.dev/icons?i=python&amp;theme=dark" width="25" height="25" align="absmiddle" alt="Python" />&nbsp;Python &nbsp;·&nbsp;
+<img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="25" height="25" align="absmiddle" alt="JavaScript" />&nbsp;JavaScript &nbsp;·&nbsp;
+<img src="https://skillicons.dev/icons?i=ts&amp;theme=dark" width="25" height="25" align="absmiddle" alt="TypeScript" />&nbsp;TypeScript &nbsp;·&nbsp;
+<img src="https://skillicons.dev/icons?i=java&amp;theme=dark" width="25" height="25" align="absmiddle" alt="Java" />&nbsp;Java &nbsp;·&nbsp;
+<img src="https://skillicons.dev/icons?i=c&amp;theme=dark" width="25" height="25" align="absmiddle" alt="C" />&nbsp;C &nbsp;·&nbsp;
+<img src="https://skillicons.dev/icons?i=solidity&amp;theme=dark" width="25" height="25" align="absmiddle" alt="Solidity" />&nbsp;Solidity &nbsp;·&nbsp;
+<img src="https://skillicons.dev/icons?i=rust&amp;theme=dark" width="25" height="25" align="absmiddle" alt="Rust (project integration)" />&nbsp;Rust (project integration)
+</p>
+
+<p><strong>◇ Web & interfaces</strong></p>
+<p>
+<img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="25" height="25" align="absmiddle" alt="React" />&nbsp;React &nbsp;·&nbsp;
+<img src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" width="25" height="25" align="absmiddle" alt="Next.js" />&nbsp;Next.js &nbsp;·&nbsp;
+<img src="https://skillicons.dev/icons?i=html&amp;theme=dark" width="25" height="25" align="absmiddle" alt="HTML" />&nbsp;HTML &nbsp;·&nbsp;
+<img src="https://skillicons.dev/icons?i=css&amp;theme=dark" width="25" height="25" align="absmiddle" alt="CSS" />&nbsp;CSS
+</p>
+
+<p><strong>◇ Backend & data</strong></p>
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi&amp;theme=dark" width="25" height="25" align="absmiddle" alt="FastAPI" />&nbsp;FastAPI &nbsp;·&nbsp;
+<img src="https://skillicons.dev/icons?i=flask&amp;theme=dark" width="25" height="25" align="absmiddle" alt="Flask" />&nbsp;Flask &nbsp;·&nbsp;
+<img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" width="25" height="25" align="absmiddle" alt="Node.js" />&nbsp;Node.js &nbsp;·&nbsp;
+<img src="https://skillicons.dev/icons?i=express&amp;theme=dark" width="25" height="25" align="absmiddle" alt="Express" />&nbsp;Express &nbsp;·&nbsp;
+<img src="https://skillicons.dev/icons?i=postgres&amp;theme=dark" width="25" height="25" align="absmiddle" alt="PostgreSQL" />&nbsp;PostgreSQL &nbsp;·&nbsp;
+<img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" width="25" height="25" align="absmiddle" alt="MySQL" />&nbsp;MySQL &nbsp;·&nbsp;
+<img src="https://skillicons.dev/icons?i=supabase&amp;theme=dark" width="25" height="25" align="absmiddle" alt="Supabase" />&nbsp;Supabase &nbsp;·&nbsp;
+<img src="https://skillicons.dev/icons?i=sqlite&amp;theme=dark" width="25" height="25" align="absmiddle" alt="SQLite" />&nbsp;SQLite
+</p>
+
+<p><strong>◇ Developer tools</strong></p>
+<p>
+<img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="25" height="25" align="absmiddle" alt="Git" />&nbsp;Git &nbsp;·&nbsp;
+<img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="25" height="25" align="absmiddle" alt="GitHub" />&nbsp;GitHub &nbsp;·&nbsp;
+<img src="https://skillicons.dev/icons?i=githubactions&amp;theme=dark" width="25" height="25" align="absmiddle" alt="GitHub Actions" />&nbsp;GitHub Actions &nbsp;·&nbsp;
+<img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" width="25" height="25" align="absmiddle" alt="Docker" />&nbsp;Docker &nbsp;·&nbsp;
+<img src="https://skillicons.dev/icons?i=kubernetes&amp;theme=dark" width="25" height="25" align="absmiddle" alt="Kubernetes" />&nbsp;Kubernetes &nbsp;·&nbsp;
+<img src="https://skillicons.dev/icons?i=vscode&amp;theme=dark" width="25" height="25" align="absmiddle" alt="VS Code" />&nbsp;VS Code
+</p>
 
 <details>
 <summary><strong>Project-specific technologies and tools</strong></summary>
