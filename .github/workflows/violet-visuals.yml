@@ -1,0 +1,73 @@
+name: Violet profile visuals
+on:
+  schedule:
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/violet-visuals.yml
+      - README.md
+permissions:
+  contents: write
+concurrency:
+  group: violet-profile-visuals
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: MrZayidKhan
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            dist/serpent.svg?palette=github-dark&color_snake=%23e9b8ff&color_dots=%231a102a,%23472a70,%237a49b4,%23ae75ef,%23e4c2ff
+            dist/serpent.gif?color_snake=%23e9b8ff&color_background=%23171022&color_dots=%231a102a,%23472a70,%237a49b4,%23ae75ef,%23e4c2ff
+      - name: Generate language spectrum
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request, html
+          from collections import Counter
+          from pathlib import Path
+          def get(url):
+              req = urllib.request.Request(url, headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json','User-Agent':'violet-profile'})
+              with urllib.request.urlopen(req, timeout=30) as res:
+                  return json.load(res)
+          counts=Counter()
+          page=1
+          while True:
+              repos=get(f'https://api.github.com/users/MrZayidKhan/repos?per_page=100&page={page}&type=owner')
+              for repo in repos:
+                  if not repo['fork'] and not repo['archived'] and repo['name'].lower()!='mrzayidkhan':
+                      counts.update(get(repo['languages_url']))
+              if len(repos)<100: break
+              page+=1
+          top=counts.most_common(7)
+          total=sum(counts.values()) or 1
+          rest=total-sum(v for _,v in top)
+          if rest>0: top.append(('Other',rest))
+          colors=['#e3b6ff','#b68af5','#9163d7','#7650b5','#a6a0ff','#d68fca','#6553a0','#52456b']
+          parts=['<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img"><title>Public repository language bytes</title><style>.seg{animation:reveal 1.4s ease-out both;transform-origin:left;transform-box:fill-box}@keyframes reveal{from{transform:scaleX(0)}to{transform:scaleX(1)}}@media(prefers-reduced-motion:reduce){.seg{animation:none}}</style><rect width="900" height="220" rx="16" fill="#171022"/><text x="28" y="36" font-family="sans-serif" font-size="18" fill="#e4c2ff" font-weight="bold">LANGUAGE SPECTRUM</text>']
+          x=28
+          for i,(name,value) in enumerate(top):
+              w=844*value/total
+              parts.append(f'<rect class="seg" x="{x:.2f}" y="55" width="{w:.2f}" height="17" fill="{colors[i]}"/>')
+              x+=w
+              lx=28+(i%4)*212; ly=109+(i//4)*48
+              parts.append(f'<circle cx="{lx+6}" cy="{ly-5}" r="5" fill="{colors[i]}"/><text x="{lx+19}" y="{ly}" font-family="sans-serif" font-size="15" fill="#f4e8ff">{html.escape(name)} · {value/total:.1%}</text>')
+          parts.append('<text x="28" y="204" font-size="11" font-family="sans-serif" fill="#b8a0d1">Public owned repositories · language bytes, not proficiency · excludes forks, archives and profile repo</text></svg>')
+          Path('dist').mkdir(exist_ok=True)
+          Path('dist/languages.svg').write_text(''.join(parts))
+          PY
+      - name: Publish generated visuals
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: violet-output
+          build_dir: dist
+          commit_message: 'Refresh violet profile visuals'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
